@@ -1,0 +1,1 @@
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/taller01-grupo007/blob/main/Cuadro%20sin%C3%B3ptico.jpeg?raw=true)
